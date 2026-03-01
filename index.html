@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+   <link rel="shortcut icon" href="./PF.png">
+</head>
+<body>
+
+<!-- ═══════════ NAVBAR ═══════════ -->
+<nav class="navbar">
+  <a href="#" class="navbar__logo">Port<span>folio</span></a>
+
+  <ul class="navbar__links">
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#skills">Compétences</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="#contact" class="btn-outline">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <div class="hero__inner">
+
+    <!-- TEXTE -->
+    <div class="hero__text">
+      <div class="hero__tag">✦ Disponible pour des projets</div>
+      <h1 class="hero__name">
+        Bonjour, je suis<br/>
+        <span>Iriana RAMANANJAFY</span>
+      </h1>
+      <p class="hero__role">Développeur Web</p>
+      <p class="hero__desc">
+        Je crée des expériences digitales élégantes et performantes.
+        Passionné par le design, le code propre et les interfaces qui font la différence.
+      </p>
+      <div class="hero__btns">
+        <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact"  class="btn btn-ghost">Me contacter</a>
+      </div>
+    </div>
+
+    <!-- CERCLE PHOTO -->
+    <div class="hero__photo-wrap">
+      <div class="ring ring-1"></div>
+      <div class="ring ring-2"></div>
+
+      <div class="photo-circle">
+  <!--═════════Ma photo ════════-->
+        <img src="./Photo.JPG" alt="Photo"
+        style="width: 100%;height: 100%; object-fit: cover;">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════ À PROPOS ═══════════ -->
+<section id="about">
+  <div class="section">
+    <p class="section__label">— Qui suis-je</p>
+    <h2 class="section__title">À <span>Propos</span></h2>
+    <p style="color:var(--muted); line-height:1.9; max-width:660px; font-size:0.95rem;">
+      Etudiant à l'EMIT Fianarantsoa <strong style="color:var(--text)">en Dévéloppement d'application internet et intranet(DA2I)</strong>,
+      je me spécialise dans la création d'interfaces modernes et d'applications web performantes.
+      J'aime transformer des idées complexes en solutions simples et belles.
+      Basé à <strong style="color:var(--cyan)">Fianarantsoa, Madagascar</strong>, ouvert aux opportunités en remote.
+    </p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ COMPÉTENCES ═══════════ -->
+<section id="skills">
+  <div class="section">
+    <p class="section__label">— Mes outils</p>
+    <h2 class="section__title">Mes <span>compétences</span></h2>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">🧩</div>
+        <div class="skill-name">HTML</div>
+        <div class="skill-desc">Structuration lisible.</div>
+        <div class="skill-bar"><div class="skill-bar__fill" style="width:70%"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">CSS</div>
+        <div class="skill-desc">Animations CSS,responsive design.</div>
+        <div class="skill-bar"><div class="skill-bar__fill" style="width:50%"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🐍</div>
+        <div class="skill-name">Python</div>
+        <div class="skill-desc">Petit Jeux 2D.</div>
+        <div class="skill-bar"><div class="skill-bar__fill" style="width:10%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════ PROJETS ═══════════ -->
+<section id="projects">
+  <div class="section">
+    <p class="section__label">— Mon travail</p>
+    <h2 class="section__title">Mes <span>projets</span></h2>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-thumb">🌐</div>
+        <div class="project-body">
+          <p class="project-tag">Web Design</p>
+          <h3 class="project-title">Site Vitrine</h3>
+          <p class="project-desc">Landing page moderne pour une startup tech, avec animations CSS et design responsive.</p>
+          <a href="#" class="project-link">Voir le projet →</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-thumb">📱</div>
+        <div class="project-body">
+          <p class="project-tag">Application</p>
+          <h3 class="project-title">Matsilo</h3>
+          <p class="project-desc">Une application qui est un jeu de reflexion.</p>
+          <a href="#" class="project-link">Voir le projet →</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-thumb">🛒</div>
+        <div class="project-body">
+          <p class="project-tag">E-commerce</p>
+          <h3 class="project-title">Boutique en ligne</h3>
+          <p class="project-desc">Plateforme e-commerce complète avec panier, paiement et gestion des commandes.</p>
+          <a href="#" class="project-link">Voir le projet →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CONTACT ═══════════ -->
+<section id="contact" class="contact-section">
+  <p class="section__label">— Travaillons ensemble</p>
+  <h2 class="contact-title">Prêt à démarrer<br/><span>un projet ?</span></h2>
+  <p class="contact-sub">Je suis disponible pour des missions freelance et des collaborations.</p>
+  <div class="contact-links">
+    <a href="mailto:irianaramananjafy@gmail.com">✉ Email</a>
+    <a href="https://github.com/Pandairi27">⌥ GitHub</a>
+    <a href="https://www.facebook.com/profile.php?id=61585925021977">ⓕ Facebook</a>
+    <a href="">✆ 038 41 910 76</a>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  Conçu &amp; développé par <span>Iriana RAMANANJAFY</span> — 2026
+</footer>
+
+</body>
+</html>
